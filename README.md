@@ -22,9 +22,9 @@
 ※ 左右の矢印キーでスライドを切り替えることができます。
 
 ## プレイ動画
-以下のURLから視聴可能です。
+以下のページから、ゲームのプレイ動画を視聴できます。
 
-https://github.com/HRB213/RENEGADING-OF-WEAKEST/releases
+https://hrb213.github.io/RENEGADING-OF-WEAKEST/movie/
 
 ## プレイ
 以下のURLからプレイ可能です。

@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gameplay | RENEGADING OF WEAKEST</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #101412;
+            color: #ffffff;
+            font-family: "Helvetica Neue", Arial, sans-serif;
+        }
+
+        /* ヘッダー */
+        header {
+            padding: 70px 20px 50px;
+            text-align: center;
+            background: linear-gradient(135deg, #101412, #20382a);
+            border-bottom: 1px solid #35483c;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: clamp(26px, 5vw, 48px);
+            font-weight: 800;
+            letter-spacing: 3px;
+        }
+
+        header .subtitle {
+            margin: 15px 0;
+            color: #83d49c;
+            font-size: 16px;
+            letter-spacing: 5px;
+        }
+
+        header p {
+            color: #b5c0b9;
+            font-size: 14px;
+        }
+
+        /* ナビゲーション */
+        nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 30px;
+        }
+
+        nav a {
+            padding: 12px 24px;
+            border: 1px solid #527a5e;
+            border-radius: 6px;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 14px;
+            transition: 0.2s;
+        }
+
+        nav a:hover {
+            background: #527a5e;
+        }
+
+        /* メインコンテンツ */
+        main {
+            max-width: 1200px;
+            margin: auto;
+            padding: 50px 24px;
+        }
+
+        section {
+            margin-bottom: 60px;
+        }
+
+        .section-label {
+            color: #83d49c;
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 3px;
+        }
+
+        section h2 {
+            margin: 8px 0 25px;
+            padding-left: 14px;
+            border-left: 4px solid #83d49c;
+            font-size: 25px;
+        }
+
+        /* 動画の配置 */
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 25px;
+        }
+
+        /* 動画カード */
+        .video-card {
+            overflow: hidden;
+            background: #1c231f;
+            border: 1px solid #35483c;
+            border-radius: 12px;
+            transition: transform 0.2s, border-color 0.2s;
+        }
+
+        .video-card:hover {
+            transform: translateY(-4px);
+            border-color: #83d49c;
+        }
+
+        video {
+            display: block;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            object-fit: contain;
+            background: #000000;
+        }
+
+        .video-info {
+            padding: 20px;
+        }
+
+        .video-number {
+            color: #83d49c;
+            font-size: 12px;
+            letter-spacing: 2px;
+        }
+
+        .video-info h3 {
+            margin: 10px 0 0;
+            font-size: 18px;
+        }
+
+        /* フッター */
+        footer {
+            padding: 30px;
+            border-top: 1px solid #35483c;
+            text-align: center;
+            color: #89958d;
+            font-size: 13px;
+        }
+
+        /* スマートフォン対応 */
+        @media (max-width: 700px) {
+            .video-grid {
+                grid-template-columns: 1fr;
+            }
+
+            header {
+                padding: 45px 20px;
+            }
+
+            main {
+                padding: 35px 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>RENEGADING OF WEAKEST</h1>
+        <div class="subtitle">GAMEPLAY</div>
+        <p>プレイ動画一覧</p>
+
+        <nav>
+            <a href="../">ゲームをプレイ</a>
+            <a href="../presentation/">紹介スライド</a>
+            <a href="https://github.com/HRB213/RENEGADING-OF-WEAKEST">
+                GitHub
+            </a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- 基本システム -->
+        <section>
+            <div class="section-label">SYSTEM</div>
+            <h2>基本システム</h2>
+
+            <div class="video-grid">
+
+                <article class="video-card">
+                    <video controls preload="metadata" playsinline>
+                        <source src="https://github.com/user-attachments/assets/dfd47319-0412-488f-aaf5-1382e4a24794">
+                    </video>
+
+                    <div class="video-info">
+                        <span class="video-number">MOVIE 01</span>
+                        <h3>ゲームスタート・メニュー画面</h3>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <video controls preload="metadata" playsinline>
+                        <source src="https://github.com/user-attachments/assets/d2830997-f753-4761-bb9a-9fd672f23ca4">
+                    </video>
+
+                    <div class="video-info">
+                        <span class="video-number">MOVIE 02</span>
+                        <h3>ステージ移動</h3>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ステージ1 -->
+        <section>
+            <div class="section-label">STAGE 01</div>
+            <h2>ステージ1</h2>
+
+            <div class="video-grid">
+
+                <article class="video-card">
+                    <video controls preload="metadata" playsinline>
+                        <source src="https://github.com/user-attachments/assets/09f18447-ade8-47b7-b328-ada47012133b">
+                    </video>
+
+                    <div class="video-info">
+                        <span class="video-number">MOVIE 03</span>
+                        <h3>ゲームオーバー</h3>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <video controls preload="metadata" playsinline>
+                        <source src="https://github.com/user-attachments/assets/7562dd39-c275-4561-a1cd-28520a53b61e">
+                    </video>
+
+                    <div class="video-info">
+                        <span class="video-number">MOVIE 04</span>
+                        <h3>ゲームクリア</h3>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ステージ2 -->
+        <section>
+            <div class="section-label">STAGE 02</div>
+            <h2>ステージ2</h2>
+
+            <div class="video-grid">
+
+                <article class="video-card">
+                    <video controls preload="metadata" playsinline>
+                        <source src="https://github.com/user-attachments/assets/04ae4a99-6e45-464b-a908-841c8124fce9">
+                    </video>
+
+                    <div class="video-info">
+                        <span class="video-number">MOVIE 05</span>
+                        <h3>岩ギミック</h3>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <video controls preload="metadata" playsinline>
+                        <source src="https://github.com/user-attachments/assets/0955f57e-e480-4f34-8b21-c3c2471709ca">
+                    </video>
+
+                    <div class="video-info">
+                        <span class="video-number">MOVIE 06</span>
+                        <h3>ゲームクリア</h3>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        © 2026 Yuta Hirobe | RENEGADING OF WEAKEST
+    </footer>
+
+    <script>
+        // 複数の動画が同時に再生されないようにする
+        const videos = document.querySelectorAll("video");
+
+        videos.forEach(video => {
+            video.addEventListener("play", () => {
+                videos.forEach(other => {
+                    if (other !== video) {
+                        other.pause();
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
