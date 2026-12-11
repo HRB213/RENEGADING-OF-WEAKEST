@@ -5,8 +5,10 @@
 | 作品名 | RENEGADING OF WEAKEST |
 | ジャンル | 3Dアクションゲーム |
 | 制作形態 | 個人制作 |
+| 開発期間 | 2025年3月～2026年12月（研究活動に伴う中断期間を含む） |
 | ゲームエンジン | Unity |
 | 使用言語 | C# |
+| 使用ツール | Unity、Visual Studio Code、Git、GitHub |
 | 対応プラットフォーム | WebGL / macOS / Windows |
 | 操作方法 | キーボード・マウス |
 
