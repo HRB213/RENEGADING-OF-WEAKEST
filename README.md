@@ -6,23 +6,13 @@
 
 <img src="タイトル.png" width="90%" alt="Title Screen">
 
-<br><br>
-
-![Unity](https://img.shields.io/badge/Unity-222222?style=for-the-badge&logo=unity&logoColor=white)
-![CSharp](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge)
-![Individual](https://img.shields.io/badge/個人制作-387A50?style=for-the-badge)
-
 <br>
 
-<a href="https://hrb213.github.io/RENEGADING-OF-WEAKEST/">
-  <img src="https://img.shields.io/badge/PLAY_GAME-387A50?style=for-the-badge" alt="ゲームをプレイ">
-</a>
-<a href="https://hrb213.github.io/RENEGADING-OF-WEAKEST/movie/">
-  <img src="https://img.shields.io/badge/GAMEPLAY_MOVIES-387A50?style=for-the-badge" alt="プレイ動画">
-</a>
-<a href="https://hrb213.github.io/RENEGADING-OF-WEAKEST/presentation/">
-  <img src="https://img.shields.io/badge/PRESENTATION-387A50?style=for-the-badge" alt="紹介スライド">
-</a>
+![Unity](https://img.shields.io/badge/Unity-222222?style=for-the-badge&logo=unity&logoColor=white)
+
+![CSharp](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge)
+
+![Individual](https://img.shields.io/badge/個人制作-387A50?style=for-the-badge)
 
 </div>
 
