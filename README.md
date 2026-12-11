@@ -1,18 +1,6 @@
 <div align="center">
 
-# RENEGADING OF WEAKEST
-
-**個人制作 3Dアクションゲーム**
-
-<img src="タイトル.png" width="90%" alt="Title Screen">
-
-<br>
-
-![Unity](https://img.shields.io/badge/Unity-222222?style=for-the-badge&logo=unity&logoColor=white)
-
-![CSharp](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge)
-
-![Individual](https://img.shields.io/badge/個人制作-387A50?style=for-the-badge)
+  <img src="タイトル.png" width="100%" alt="Title Screen">
 
 </div>
 
